@@ -34,11 +34,11 @@
 ## 获取公钥
 ```
 //全局配置 Git 的用户名和邮箱
-git config --global user.name "f30040931"
-git config --global user.email "fengwenwei2@huawei.com"
+git config --global user.name "fww"
+git config --global user.email "12345@163.com"
 
 //生成 ssh key (一路回车确认不要设置密码)；
-ssh-keygen -t rsa -C "fengwenwei2@huawei.com"
+ssh-keygen -t rsa -C "12345@163.com"
 
 //获取ssh key；
 cat ~/.ssh/id_rsa.pub 
