@@ -151,6 +151,12 @@ git branch -r
 // 查看本地和远程分支
 git branch -a
 
+// 显示每个分支的最新提交 SHA-1 值和提交说明，以及该分支与上游分支的追踪关系。
+git branch -v：
+
+// 在 -v 的基础上，额外显示链接工作区（worktree）的路径以及上游分支的具体名称。当前工作区的 HEAD 路径不会显示，因为它始终是你当前的目录
+git branch -vv：
+
 // 删除本地分支
 git branch -D <branch-name>
 
